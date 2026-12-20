@@ -1,5 +1,7 @@
 # dsh-three-level-agent
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 三级代理插件 — three-level agent mode for DeepSeek Harness.
 
 ## What it does
@@ -55,3 +57,7 @@ Plugin rows are edited in the profile's `cordis.patch.yml`:
     maxDepth: 2
     maxActiveSubagents: 128
 ```
+
+## License
+
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
